@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木野设计 · 品牌视觉与网页</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}:root{--ink:#0d1117;--ink2:#161b22;--line:rgba(255,255,255,.09);--txt:#e6edf3;--sub:#8b949e;--acc:#5eead4;--acc2:#38bdf8}
+body{background:var(--ink);color:var(--txt);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(13,17,23,.72);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.5px}
+.dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+nav ul{display:flex;gap:34px;list-style:none;font-size:14px;color:var(--sub)}
+nav ul a{color:inherit;text-decoration:none;transition:.2s}nav ul a:hover{color:var(--txt)}
+.btn{display:inline-block;padding:12px 24px;border-radius:10px;font-size:14px;font-weight:600;text-decoration:none;transition:.25s}
+.btn-p{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#06251f}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(94,234,212,.25)}
+.btn-g{border:1px solid var(--line);color:var(--txt)}.btn-g:hover{border-color:rgba(255,255,255,.3)}
+.hero{padding:130px 0 110px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:620px;height:620px;right:-180px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.22),transparent 62%);filter:blur(20px)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--acc);border:1px solid rgba(94,234,212,.28);background:rgba(94,234,212,.07);padding:6px 14px;border-radius:999px;margin-bottom:28px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.14;letter-spacing:-1.5px;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin-top:26px;max-width:600px;color:var(--sub);font-size:17px}
+.cta{margin-top:44px;display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:flex;gap:56px;margin-top:76px;flex-wrap:wrap}
+.stat b{display:block;font-size:34px;font-weight:800;letter-spacing:-1px}.stat span{font-size:13px;color:var(--sub)}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.sh{font-size:13px;letter-spacing:2.4px;color:var(--acc);text-transform:uppercase;margin-bottom:14px}
+h2{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.8px;margin-bottom:52px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{background:linear-gradient(180deg,var(--ink2),rgba(22,27,34,.4));border:1px solid var(--line);border-radius:16px;padding:34px 30px;transition:.28s}
+.card:hover{transform:translateY(-5px);border-color:rgba(94,234,212,.35)}
+.num{font-size:12px;color:var(--acc);letter-spacing:2px;margin-bottom:18px}
+.card h3{font-size:19px;margin-bottom:12px}.card p{font-size:14px;color:var(--sub)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.step{border-left:2px solid rgba(94,234,212,.4);padding-left:20px}
+.step b{display:block;font-size:15px;margin-bottom:6px}.step span{font-size:13.5px;color:var(--sub)}
+footer{padding:60px 0 80px;border-top:1px solid var(--line);color:var(--sub);font-size:13.5px}
+.fgrid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.rev{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.16,.84,.44,1)}.rev.on{opacity:1;transform:none}
+@media(max-width:720px){nav ul{display:none}.hero{padding:80px 0 70px}.stats{gap:32px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<div class="logo"><i class="dot"></i>木野设计</div>
+<ul><li><a href="#service">服务</a></li><li><a href="#works">案例</a></li><li><a href="#flow">流程</a></li></ul>
+<a class="btn btn-p" href="#contact">聊一聊</a>
+</nav></div></header>
+
+<div class="hero"><div class="wrap">
+<div class="tag rev">● 本周还有 2 个档期</div>
+<h1 class="rev">你的品牌，<br>值得一个<em>能打开的网页</em></h1>
+<p class="lead rev">从品牌视觉到落地页，一个人做完，不外包、不转手。谈清楚需求后三天内给你能看到的东西，改到你说好为止。</p>
+<div class="cta rev"><a class="btn btn-p" href="#contact">说说你的需求</a><a class="btn btn-g" href="#works">先看案例</a></div>
+<div class="stats rev">
+<div class="stat"><b>6</b><span>年视觉与前端</span></div>
+<div class="stat"><b>120+</b><span>交付页面</span></div>
+<div class="stat"><b>3 天</b><span>首版出稿</span></div>
+</div>
+</div></div>
+
+<section id="service"><div class="wrap">
+<p class="sh rev">Service</p><h2 class="rev">能做的三件事</h2>
+<div class="grid">
+<div class="card rev"><div class="num">01 / 品牌</div><h3>品牌视觉</h3><p>Logo、配色、字体规范，一套能直接用的基础视觉，不用每次都从零找参考。</p></div>
+<div class="card rev"><div class="num">02 / 网页</div><h3>落地页与官网</h3><p>单页或五页内的小站，手机电脑都好看，打开三秒内加载完。</p></div>
+<div class="card rev"><div class="num">03 / 物料</div><h3>推广物料</h3><p>海报、详情页、朋友圈图，一次做完一套，风格统一。</p></div>
+</div></div></section>
+
+<section id="works"><div class="wrap">
+<p class="sh rev">Works</p><h2 class="rev">最近做的</h2>
+<div class="grid">
+<div class="card rev"><div class="num">餐饮 / 落地页</div><h3>小满面包房</h3><p>从招牌到点单页，一条街的小店也值得被认真介绍。</p></div>
+<div class="card rev"><div class="num">教育 / 官网</div><h3>启明自习室</h3><p>课程介绍、价格、预约三步走完，家长不用打电话问。</p></div>
+<div class="card rev"><div class="num">个人 / 主页</div><h3>自由摄影师阿岚</h3><p>作品墙 + 档期表，接单从私信变成直接预约。</p></div>
+</div></div></section>
+
+<section id="flow"><div class="wrap">
+<p class="sh rev">Process</p><h2 class="rev">怎么合作</h2>
+<div class="flow">
+<div class="step rev"><b>1 聊需求</b><span>你说想要什么样，我给你看三个方向</span></div>
+<div class="step rev"><b>2 定方案</b><span>报价、页数、交付时间一次讲清楚</span></div>
+<div class="step rev"><b>3 出首版</b><span>三天内给你能点开的网页</span></div>
+<div class="step rev"><b>4 改到满意</b><span>两轮内免费改，超出按次算</span></div>
+</div></div></section>
+
+<footer id="contact"><div class="wrap fgrid">
+<div><div class="logo" style="margin-bottom:14px"><i class="dot"></i>木野设计</div><div>品牌视觉 · 落地页 · 推广物料</div></div>
+<div style="text-align:right"><div>微信 / 电话：138-0000-0000</div><div>工作日 10:00 – 21:00</div></div>
+</div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>{es.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('on'),i*90);io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',ev=>{const t=document.querySelector(a.getAttribute('href'));if(t){ev.preventDefault();t.scrollIntoView({behavior:'smooth'})}})});
+</script>
+</body>
+</html>
